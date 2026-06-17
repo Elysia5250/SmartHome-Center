@@ -1,0 +1,13 @@
+{
+  "speech": {
+    "engine": "baidu",
+    "baidu": {
+      "api_key": "rd9cDHR0v86Iy8yewEzn4Zaz",
+      "secret_key": "j78B15Qb3srykkwGHY9jzBMS3lLGO7o8",
+      "app_id": "123527390"
+    }
+  },
+  "display": {
+    "custom_title": "202班 邬亦劼 2024210636"
+  }
+}
